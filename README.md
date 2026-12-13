@@ -30,6 +30,10 @@ These are starting points, not legal advice. Adapt them to your sector, regulato
 
 The example rows and entries describe an invented company, Kaveri Health Insurance. Replace them with your own.
 
+## About the author
+
+Created by [Sanjeev Jaiswal](https://sanjeevjaiswal.com), an independent security advisor and [fractional CISO](https://sanjeevjaiswal.com/fractional-ciso/) for AI startups. Connect on [LinkedIn](https://www.linkedin.com/in/jassics/).
+
 ## Licence
 
 MIT. See `LICENSE`.
